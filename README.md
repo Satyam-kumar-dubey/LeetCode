@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/1046-last-stone-weight) |
 | [1260-shift-2d-grid](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/1260-shift-2d-grid) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Simulation
 |  |
 | ------- |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Recursion
 |  |
 | ------- |
