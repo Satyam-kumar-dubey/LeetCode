@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3903-smallest-stable-index-i](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [3975-filter-occupied-intervals](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3975-filter-occupied-intervals) |
 ## Greedy
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0724-find-pivot-index) |
 | [3903-smallest-stable-index-i](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Tree
 |  |
 | ------- |
