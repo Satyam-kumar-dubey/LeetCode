@@ -14,7 +14,7 @@ public:
             if(m[arr[i]] == 1)
             {
                 v.push_back(arr[i]);
-                m[arr[i]]++;
+                
             }
         }
         if(k <= v.size())
