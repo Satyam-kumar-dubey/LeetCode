@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0198-house-robber) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0169-majority-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2295-replace-elements-in-an-array) |
@@ -180,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0169-majority-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -257,4 +261,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
