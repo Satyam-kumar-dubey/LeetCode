@@ -2,21 +2,23 @@ class Solution {
 public:
     int majorityElement(vector<int>& nums)
     {
-        map<int,int>m;
-        for(int x : nums)
-        m[x]++;
-
-        int mj = nums[0], cnt = 0;
-        for(auto &it : m)
-        {
-            if(it.second > cnt && it.second > (nums.size()/2))
+       int cand = nums[0], cnt = 0;
+       for(int i=0; i<nums.size(); i++)
+       {
+            if(cnt == 0)
             {
-                cnt = it.second;
-                mj = it.first;
+                cand = nums[i];
+                cnt++;
             }
-
+            else if(nums[i] == cand)
+            cnt++;
+            else
+            {
+                cnt--;
+            }
+            if(cnt < 0)
+            cnt = 0;
         }
-        return mj;
-        
+       return cand;
     }
 };
