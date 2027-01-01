@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0278-first-bad-version) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Two Pointers
 |  |
@@ -279,4 +280,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0229-majority-element-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
