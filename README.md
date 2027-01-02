@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0015-3sum) |
 | [0053-maximum-subarray](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0152-maximum-product-subarray) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0229-majority-element-ii) |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/0075-sort-colors) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/Satyam-kumar-dubey/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
